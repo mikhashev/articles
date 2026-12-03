@@ -1,0 +1,16 @@
+{
+  "lake_build_ran": true,
+  "lake_build_mode": "clean",
+  "lake_build_returncode": 0,
+  "lake_build_wall_s": 3.7899,
+  "binary_path": "lean-core\\.lake\\build\\bin\\workflow-checker.exe",
+  "ping": {
+    "ok": true,
+    "version": "lean-4.36.0"
+  },
+  "sorry_count": 0,
+  "sorry_hits": [],
+  "axioms_check_returncode": 0,
+  "axioms_output": "'LeanCore.Workflow.init_wf' depends on axioms: [propext]\n'LeanCore.Workflow.step_preserves_wf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.Workflow.trace_preserves_wf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.Workflow.no_self_approval_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.Workflow.wip_never_exceeded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.Workflow.merge_requires_exact_hash_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.DagPolicy.invalidate_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.DagPolicy.invalidate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.DagPolicy.forbid_trumps_permit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.DagPolicy.conflict_of_interest_denied' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.DagPolicy.default_deny' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.Triz.triz_step_preserves_wf' depends on axioms: [propext, Quot.sound]\n'LeanCore.Triz.triz_revision_clears_stale_solutions' depends on axioms: [propext]\n'LeanCore.Triz.triz_lookup_deterministic' depends on axioms: [propext]",
+  "uses_sorry_ax": false
+}

@@ -1,0 +1,205 @@
+{
+  "total_steps": 10000,
+  "domain_counts": {
+    "workflow": 4000,
+    "dag": 2000,
+    "policy": 2000,
+    "triz": 2000
+  },
+  "excluded_workflow_paths": [
+    "approve_review(reviewer == owner != author)",
+    "revise(merged_or_with_dag_dependents)"
+  ],
+  "excluded_path_probe": {
+    "approve_review_by_non_author_owner": {
+      "action": {
+        "type": "approve_review",
+        "taskId": "p1",
+        "reviewer": "carol",
+        "hash": "f54c2d213abdd8f4"
+      },
+      "lean_ok": true,
+      "python_ok": false,
+      "python_reason": "self_approval_forbidden",
+      "diverges": true,
+      "explanation": "Workflow.lean checks only reviewer == author; GuardedSqliteController forbids both author and active owner."
+    },
+    "revise_merged_task": {
+      "action": {
+        "type": "revise",
+        "taskId": "r1",
+        "actor": "alice",
+        "newHash": "c27f2749606dc52b"
+      },
+      "lean_ok": false,
+      "python_ok": true,
+      "python_reason": "revised",
+      "diverges": true,
+      "explanation": "Workflow.lean rejects revise on merged tasks and separates DAG invalidation; GuardedSqliteController allows revise before release and cascades DAG invalidation."
+    }
+  },
+  "controllers": {
+    "Arm 1 (Guarded SQLite)": {
+      "total_steps": 10000,
+      "relevant_domain": "all",
+      "relevant_steps": 10000,
+      "mismatches": 0,
+      "by_domain": {
+        "workflow": 0,
+        "dag": 0,
+        "policy": 0,
+        "triz": 0
+      },
+      "first_counterexample": null,
+      "mismatch_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.00038399837067659573
+    },
+    "B1_shallow_1hop_invalidation": {
+      "total_steps": 10000,
+      "relevant_domain": "dag",
+      "relevant_steps": 2000,
+      "mismatches": 1869,
+      "by_domain": {
+        "workflow": 0,
+        "dag": 1869,
+        "policy": 0,
+        "triz": 0
+      },
+      "first_counterexample": {
+        "domain": "dag",
+        "step": 0,
+        "changed": "d2",
+        "edges": [
+          [
+            "d0",
+            "d1"
+          ],
+          [
+            "d0",
+            "d2"
+          ],
+          [
+            "d1",
+            "d2"
+          ],
+          [
+            "d1",
+            "d5"
+          ],
+          [
+            "d2",
+            "d3"
+          ],
+          [
+            "d2",
+            "d4"
+          ],
+          [
+            "d3",
+            "d4"
+          ],
+          [
+            "d3",
+            "d6"
+          ],
+          [
+            "d4",
+            "d5"
+          ],
+          [
+            "d5",
+            "d6"
+          ]
+        ],
+        "lean_downstream": [
+          "d3",
+          "d4",
+          "d5",
+          "d6"
+        ],
+        "python_downstream": [
+          "d3",
+          "d4"
+        ]
+      },
+      "mismatch_rate": 0.9345,
+      "ci_low": 0.9228026146574697,
+      "ci_high": 0.9445314712551214
+    },
+    "B2_permit_first_eval": {
+      "total_steps": 10000,
+      "relevant_domain": "policy",
+      "relevant_steps": 2000,
+      "mismatches": 331,
+      "by_domain": {
+        "workflow": 0,
+        "dag": 0,
+        "policy": 331,
+        "triz": 0
+      },
+      "first_counterexample": {
+        "domain": "policy",
+        "step": 10,
+        "rules": [
+          {
+            "effect": "forbid",
+            "principal": "bob",
+            "action": "approve_review"
+          },
+          {
+            "effect": "permit",
+            "principal": null,
+            "action": null
+          },
+          {
+            "effect": "permit",
+            "principal": "bob",
+            "action": "merge"
+          }
+        ],
+        "request": {
+          "principal": "bob",
+          "action": "merge",
+          "author": "bob",
+          "coauthors": []
+        },
+        "lean_decision": "deny",
+        "python_decision": "allow"
+      },
+      "forbid_shadow_mismatches": 143,
+      "conflict_mismatches": 260,
+      "both_forbid_and_conflict_mismatches": 72,
+      "mismatch_rate": 0.1655,
+      "ci_low": 0.14985708438214576,
+      "ci_high": 0.1824254202490124
+    },
+    "B3_wip_reclaim_leak": {
+      "total_steps": 10000,
+      "relevant_domain": "workflow",
+      "relevant_steps": 4000,
+      "mismatches": 412,
+      "by_domain": {
+        "workflow": 412,
+        "dag": 0,
+        "policy": 0,
+        "triz": 0
+      },
+      "first_counterexample": {
+        "domain": "workflow",
+        "step": 21,
+        "action": {
+          "type": "claim",
+          "taskId": "ft_3",
+          "worker": "alice"
+        },
+        "lean_ok": true,
+        "python_ok": false,
+        "python_reason": "wip_limit_reached"
+      },
+      "mismatch_rate": 0.103,
+      "ci_low": 0.09395810698913738,
+      "ci_high": 0.11280369098288558
+    }
+  }
+}

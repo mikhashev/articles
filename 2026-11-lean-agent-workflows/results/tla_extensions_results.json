@@ -1,0 +1,28 @@
+{
+  "tool": "TLA+ / TLC",
+  "tla2tools_version": "1.7.4",
+  "tla2tools_sha256": "936A262061C914694DFD669A543BE24573C45D5AA0FF20A8B96B23D01E050E88",
+  "models": {
+    "CanaryQuarantine": {
+      "tlc_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "no_error": true,
+      "deadlock_found": false,
+      "violated_invariant": null,
+      "states_generated": 210,
+      "distinct_states": 161,
+      "states_left_on_queue": 0,
+      "state_space_depth": 14,
+      "tlc_reported_duration": "00s",
+      "counterexample_state_count": 0,
+      "counterexample_transition_count": 0,
+      "counterexample_summary": null,
+      "counterexample_trace": [],
+      "spec": "CanaryQuarantine",
+      "config": "CanaryQuarantine.cfg",
+      "deadlock_check_enabled": true,
+      "exit_code": 0,
+      "wall_time_s": 0.7274,
+      "wall_time_ms": 727.4
+    }
+  }
+}

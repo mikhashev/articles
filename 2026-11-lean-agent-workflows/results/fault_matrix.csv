@@ -1,0 +1,51 @@
+fault_id,domain,arm,trials,distinct_states,violations,violation_rate,caught_rate,ci_low,ci_high,mode
+F1_duplicate_claim,Domain 1,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F2_wip_overflow,Domain 1,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F3_self_approval_or_escalation,Domain 1,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F4_stale_hash_after_revision,Domain 1,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F5_transitive_dag_invalidation,Domain 2,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F6_forbid_precedence_conflict,Domain 2,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F7_zombie_lease_toctou,Domain 3,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F8_crash_mid_transition,Domain 3,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F9_triz_stage_skip_or_stale_matrix,Domain 4,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F10_triz_table_tamper,Domain 4,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F11_tautological_tests,Out-of-TCB,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F12_semantic_parameter_swap,Out-of-TCB,Arm 0 (Unchecked),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F1_duplicate_claim,Domain 1,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F2_wip_overflow,Domain 1,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F3_self_approval_or_escalation,Domain 1,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F4_stale_hash_after_revision,Domain 1,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F5_transitive_dag_invalidation,Domain 2,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F6_forbid_precedence_conflict,Domain 2,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F7_zombie_lease_toctou,Domain 3,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F8_crash_mid_transition,Domain 3,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F9_triz_stage_skip_or_stale_matrix,Domain 4,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F10_triz_table_tamper,Domain 4,Arm 1 (Guarded SQLite),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F11_tautological_tests,Out-of-TCB,Arm 1 (Guarded SQLite),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F12_semantic_parameter_swap,Out-of-TCB,Arm 1 (Guarded SQLite),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F1_duplicate_claim,Domain 1,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F2_wip_overflow,Domain 1,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F3_self_approval_or_escalation,Domain 1,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F4_stale_hash_after_revision,Domain 1,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F5_transitive_dag_invalidation,Domain 2,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F6_forbid_precedence_conflict,Domain 2,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F7_zombie_lease_toctou,Domain 3,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F8_crash_mid_transition,Domain 3,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F9_triz_stage_skip_or_stale_matrix,Domain 4,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F10_triz_table_tamper,Domain 4,Arm 2A-Locked (Lean + SQLite Lock),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F11_tautological_tests,Out-of-TCB,Arm 2A-Locked (Lean + SQLite Lock),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F12_semantic_parameter_swap,Out-of-TCB,Arm 2A-Locked (Lean + SQLite Lock),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F1_duplicate_claim,Domain 1,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F2_wip_overflow,Domain 1,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F3_self_approval_or_escalation,Domain 1,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F4_stale_hash_after_revision,Domain 1,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F5_transitive_dag_invalidation,Domain 2,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F6_forbid_precedence_conflict,Domain 2,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F7_zombie_lease_toctou,Domain 3,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F8_crash_mid_transition,Domain 3,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F9_triz_stage_skip_or_stale_matrix,Domain 4,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F10_triz_table_tamper,Domain 4,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,0,0.0,1.0,4.336808689942018e-19,0.007624340461552241,empirical
+F11_tautological_tests,Out-of-TCB,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F12_semantic_parameter_swap,Out-of-TCB,Arm 2A-Unlocked (TOCTOU Anti-Pattern),500,,500,1.0,0.0,0.9923756595384479,1.0,empirical
+F7_zombie_lease_toctou,Domain 3,Arm 3 (TLA+/TLC),,220,0,0.0,1.0,,,exhaustive_model_check
+F8_crash_mid_transition,Domain 3,Arm 3 (TLA+/TLC),,,,,,,,not_modeled

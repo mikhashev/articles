@@ -1,0 +1,6 @@
+bug_id,domain,unit_tests_caught,hypothesis_caught,lean_diff_oracle_caught,tla_tlc_caught,tla_tlc_status,concurrent_f7_caught,out_of_tcb_sandbox_caught
+B1_shallow_1hop_invalidation,Domain 2,False,True,True,,not_modeled,False,False
+B2_permit_first_eval,Domain 2,False,True,True,,not_modeled,False,False
+B3_wip_reclaim_leak,Domain 1,False,True,True,,not_modeled,False,False
+B4_missing_fencing_token,Domain 3,False,False,False,True,caught,True,False
+B5_tautological_evidence_trust,Out-of-TCB,False,False,False,,not_modeled,False,True

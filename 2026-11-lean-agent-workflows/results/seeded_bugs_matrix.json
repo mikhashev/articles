@@ -1,0 +1,59 @@
+{
+  "bugs": [
+    {
+      "bug_id": "B1_shallow_1hop_invalidation",
+      "domain": "Domain 2",
+      "unit_tests_caught": false,
+      "hypothesis_caught": true,
+      "lean_diff_oracle_caught": true,
+      "tla_tlc_caught": null,
+      "tla_tlc_status": "not_modeled",
+      "concurrent_f7_caught": false,
+      "out_of_tcb_sandbox_caught": false
+    },
+    {
+      "bug_id": "B2_permit_first_eval",
+      "domain": "Domain 2",
+      "unit_tests_caught": false,
+      "hypothesis_caught": true,
+      "lean_diff_oracle_caught": true,
+      "tla_tlc_caught": null,
+      "tla_tlc_status": "not_modeled",
+      "concurrent_f7_caught": false,
+      "out_of_tcb_sandbox_caught": false
+    },
+    {
+      "bug_id": "B3_wip_reclaim_leak",
+      "domain": "Domain 1",
+      "unit_tests_caught": false,
+      "hypothesis_caught": true,
+      "lean_diff_oracle_caught": true,
+      "tla_tlc_caught": null,
+      "tla_tlc_status": "not_modeled",
+      "concurrent_f7_caught": false,
+      "out_of_tcb_sandbox_caught": false
+    },
+    {
+      "bug_id": "B4_missing_fencing_token",
+      "domain": "Domain 3",
+      "unit_tests_caught": false,
+      "hypothesis_caught": false,
+      "lean_diff_oracle_caught": false,
+      "tla_tlc_caught": true,
+      "tla_tlc_status": "caught",
+      "concurrent_f7_caught": true,
+      "out_of_tcb_sandbox_caught": false
+    },
+    {
+      "bug_id": "B5_tautological_evidence_trust",
+      "domain": "Out-of-TCB",
+      "unit_tests_caught": false,
+      "hypothesis_caught": false,
+      "lean_diff_oracle_caught": false,
+      "tla_tlc_caught": null,
+      "tla_tlc_status": "not_modeled",
+      "concurrent_f7_caught": false,
+      "out_of_tcb_sandbox_caught": true
+    }
+  ]
+}

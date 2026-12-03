@@ -1,0 +1,80 @@
+{
+  "tool": "TLA+ / TLC",
+  "tla2tools_version": "1.7.4",
+  "tla2tools_sha256": "936A262061C914694DFD669A543BE24573C45D5AA0FF20A8B96B23D01E050E88",
+  "models": {
+    "TaskLeaseBuggy": {
+      "tlc_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "no_error": false,
+      "deadlock_found": false,
+      "violated_invariant": "SafetyInvariant",
+      "states_generated": 16,
+      "distinct_states": 16,
+      "states_left_on_queue": 5,
+      "state_space_depth": 5,
+      "tlc_reported_duration": "00s",
+      "counterexample_state_count": 5,
+      "counterexample_transition_count": 4,
+      "counterexample_summary": "Init -> Claim -> ExpireLease -> Claim -> ZombieMerge",
+      "counterexample_trace": [
+        {
+          "state_index": 1,
+          "action": "Init",
+          "detail": "Initial predicate",
+          "variables": "/\\ epoch = 0\n/\\ owner = \"NONE\"\n/\\ leaseActive = FALSE\n/\\ status = \"open\"\n/\\ workerCached = [ W1 |-> [canMerge |-> FALSE, cachedEpoch |-> 0],\n  W2 |-> [canMerge |-> FALSE, cachedEpoch |-> 0] ]\n/\\ commitLog = <<>>"
+        },
+        {
+          "state_index": 2,
+          "action": "Claim",
+          "detail": "Claim line 33, col 5 to line 40, col 38 of module TaskLeaseBuggy",
+          "variables": "/\\ epoch = 1\n/\\ owner = \"W1\"\n/\\ leaseActive = TRUE\n/\\ status = \"open\"\n/\\ workerCached = [ W1 |-> [canMerge |-> TRUE, cachedEpoch |-> 1],\n  W2 |-> [canMerge |-> FALSE, cachedEpoch |-> 0] ]\n/\\ commitLog = <<>>"
+        },
+        {
+          "state_index": 3,
+          "action": "ExpireLease",
+          "detail": "ExpireLease line 43, col 5 to line 46, col 66 of module TaskLeaseBuggy",
+          "variables": "/\\ epoch = 1\n/\\ owner = \"W1\"\n/\\ leaseActive = FALSE\n/\\ status = \"open\"\n/\\ workerCached = [ W1 |-> [canMerge |-> TRUE, cachedEpoch |-> 1],\n  W2 |-> [canMerge |-> FALSE, cachedEpoch |-> 0] ]\n/\\ commitLog = <<>>"
+        },
+        {
+          "state_index": 4,
+          "action": "Claim",
+          "detail": "Claim line 33, col 5 to line 40, col 38 of module TaskLeaseBuggy",
+          "variables": "/\\ epoch = 2\n/\\ owner = \"W2\"\n/\\ leaseActive = TRUE\n/\\ status = \"open\"\n/\\ workerCached = [ W1 |-> [canMerge |-> TRUE, cachedEpoch |-> 1],\n  W2 |-> [canMerge |-> TRUE, cachedEpoch |-> 2] ]\n/\\ commitLog = <<>>"
+        },
+        {
+          "state_index": 5,
+          "action": "ZombieMerge",
+          "detail": "ZombieMerge line 50, col 5 to line 54, col 46 of module TaskLeaseBuggy",
+          "variables": "/\\ epoch = 2\n/\\ owner = \"W2\"\n/\\ leaseActive = TRUE\n/\\ status = \"merged\"\n/\\ workerCached = [ W1 |-> [canMerge |-> FALSE, cachedEpoch |-> 1],\n  W2 |-> [canMerge |-> TRUE, cachedEpoch |-> 2] ]\n/\\ commitLog = <<[epoch |-> 1, worker |-> \"W1\"]>>"
+        }
+      ],
+      "spec": "TaskLeaseBuggy",
+      "config": "TaskLeaseBuggy.cfg",
+      "deadlock_check_enabled": false,
+      "exit_code": 12,
+      "wall_time_s": 0.6632,
+      "wall_time_ms": 663.2
+    },
+    "TaskLeaseFixed": {
+      "tlc_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+      "no_error": true,
+      "deadlock_found": false,
+      "violated_invariant": null,
+      "states_generated": 581,
+      "distinct_states": 220,
+      "states_left_on_queue": 0,
+      "state_space_depth": 11,
+      "tlc_reported_duration": "00s",
+      "counterexample_state_count": 0,
+      "counterexample_transition_count": 0,
+      "counterexample_summary": null,
+      "counterexample_trace": [],
+      "spec": "TaskLeaseFixed",
+      "config": "TaskLeaseFixed.cfg",
+      "deadlock_check_enabled": true,
+      "exit_code": 0,
+      "wall_time_s": 0.7117,
+      "wall_time_ms": 711.7
+    }
+  }
+}

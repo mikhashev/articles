@@ -1,0 +1,13 @@
+[project]
+name = "lean-agent-workflows-study"
+version = "0.1.0"
+description = "Pre-registered cross-domain comparison of Lean 4, TLA+/TLC, and Python+SQLite+Hypothesis for agent workflow governance"
+requires-python = ">=3.12"
+dependencies = [
+    "hypothesis>=6.120.0",
+    "matplotlib>=3.9.0",
+    "numpy>=2.0.0",
+    "pydantic>=2.9.0",
+    "pytest>=8.3.0",
+    "scipy>=1.14.0",
+]

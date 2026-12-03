@@ -1,0 +1,10 @@
+name = "lean_core"
+version = "0.1.0"
+defaultTargets = ["workflow-checker"]
+
+[[lean_lib]]
+name = "LeanCore"
+
+[[lean_exe]]
+name = "workflow-checker"
+root = "LeanCore.Main"

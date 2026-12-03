@@ -1,0 +1,340 @@
+{
+  "scope": "exploratory",
+  "all_passed": true,
+  "total_wall_time_s": 3.7072,
+  "lean_nasa_triz": {
+    "scope": "exploratory",
+    "passed": true,
+    "lake_build_returncode": 0,
+    "lake_build_wall_s": 1.2493,
+    "verify_returncode": 0,
+    "verify_wall_s": 0.4203,
+    "total_wall_s": 1.6696,
+    "sorry_count": 0,
+    "sorry_hits": [],
+    "uses_sorry_ax": false,
+    "has_n_minus_2_release_history_retained": true,
+    "has_stale_n_minus_2_rollback_preserved": false,
+    "theorem_count": 28,
+    "theorem_taxonomy": {
+      "scope": "exploratory",
+      "universal_invariants": 18,
+      "definitional_and_witness": 4,
+      "worked_examples": 6,
+      "other": 0,
+      "total_audited": 28
+    },
+    "theorem_names": [
+      "LeanCore.NasaTriz.high_water_mark_ge_all",
+      "LeanCore.NasaTriz.safety_critical_never_classE",
+      "LeanCore.NasaTriz.class2_bugfix_preserves_part1",
+      "LeanCore.NasaTriz.swe021_prototype_escalation_example",
+      "LeanCore.NasaTriz.nhb8040_class2_vs_class1_example",
+      "LeanCore.NasaTriz.admitApproval_preserves_wf",
+      "LeanCore.NasaTriz.no_self_or_common_mode_approval",
+      "LeanCore.NasaTriz.audit_no_self_or_common_mode_approval",
+      "LeanCore.NasaTriz.common_mode_identical_prompt_rejected",
+      "LeanCore.NasaTriz.r76_verb_count",
+      "LeanCore.NasaTriz.agc_step_preserves_wf",
+      "LeanCore.NasaTriz.agc_trace_preserves_wf",
+      "LeanCore.NasaTriz.r76_mutual_exclusion",
+      "LeanCore.NasaTriz.v92_inhibited_in_flight",
+      "LeanCore.NasaTriz.bailout_preserves_phase_and_sheds_ext_verb",
+      "LeanCore.NasaTriz.lm_v92_inhibited_after_v37_example",
+      "LeanCore.NasaTriz.initBatchState_wf",
+      "LeanCore.NasaTriz.batch_step_preserves_wf",
+      "LeanCore.NasaTriz.batch_trace_preserves_wf",
+      "LeanCore.NasaTriz.retroactive_quarantine_complete",
+      "LeanCore.NasaTriz.fc75_and_pulltest_quarantine_example",
+      "LeanCore.NasaTriz.icd_step_preserves_wf",
+      "LeanCore.NasaTriz.icd_trace_preserves_wf",
+      "LeanCore.NasaTriz.icd_debt_ceiling_preserved",
+      "LeanCore.NasaTriz.n_minus_2_release_history_retained",
+      "LeanCore.NasaTriz.nhb8040_icd_rollup_and_n_minus_2_example",
+      "LeanCore.NasaTriz.syntactic_guard_blind_to_intent",
+      "LeanCore.NasaTriz.framing_error_outside_tcb"
+    ],
+    "theorems": [
+      {
+        "theorem": "LeanCore.NasaTriz.high_water_mark_ge_all",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.safety_critical_never_classE",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.class2_bugfix_preserves_part1",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.swe021_prototype_escalation_example",
+        "axioms": [],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.nhb8040_class2_vs_class1_example",
+        "axioms": [
+          "propext"
+        ],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.admitApproval_preserves_wf",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.no_self_or_common_mode_approval",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.audit_no_self_or_common_mode_approval",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.common_mode_identical_prompt_rejected",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.r76_verb_count",
+        "axioms": [],
+        "category": "definitional_or_witness"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.agc_step_preserves_wf",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.agc_trace_preserves_wf",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.r76_mutual_exclusion",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.v92_inhibited_in_flight",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.bailout_preserves_phase_and_sheds_ext_verb",
+        "axioms": [
+          "propext"
+        ],
+        "category": "definitional_or_witness"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.lm_v92_inhibited_after_v37_example",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.initBatchState_wf",
+        "axioms": [
+          "propext"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.batch_step_preserves_wf",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.batch_trace_preserves_wf",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.retroactive_quarantine_complete",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.fc75_and_pulltest_quarantine_example",
+        "axioms": [
+          "propext"
+        ],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.icd_step_preserves_wf",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.icd_trace_preserves_wf",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.icd_debt_ceiling_preserved",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.n_minus_2_release_history_retained",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "universal_invariant"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.nhb8040_icd_rollup_and_n_minus_2_example",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "category": "worked_example"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.syntactic_guard_blind_to_intent",
+        "axioms": [
+          "propext"
+        ],
+        "category": "definitional_or_witness"
+      },
+      {
+        "theorem": "LeanCore.NasaTriz.framing_error_outside_tcb",
+        "axioms": [
+          "propext"
+        ],
+        "category": "definitional_or_witness"
+      }
+    ],
+    "non_standard_axioms": [],
+    "build_output": "\u2714 [2/3] Built LeanCore.NasaTriz (1.2s)\nBuild completed successfully (3 jobs).",
+    "axioms_output": "'LeanCore.NasaTriz.high_water_mark_ge_all' depends on axioms: [propext]\n'LeanCore.NasaTriz.safety_critical_never_classE' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.class2_bugfix_preserves_part1' depends on axioms: [propext]\n'LeanCore.NasaTriz.swe021_prototype_escalation_example' does not depend on any axioms\n'LeanCore.NasaTriz.nhb8040_class2_vs_class1_example' depends on axioms: [propext]\n'LeanCore.NasaTriz.admitApproval_preserves_wf' depends on axioms: [propext]\n'LeanCore.NasaTriz.no_self_or_common_mode_approval' depends on axioms: [propext]\n'LeanCore.NasaTriz.audit_no_self_or_common_mode_approval' depends on axioms: [propext]\n'LeanCore.NasaTriz.common_mode_identical_prompt_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.r76_verb_count' does not depend on any axioms\n'LeanCore.NasaTriz.agc_step_preserves_wf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.agc_trace_preserves_wf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.r76_mutual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.v92_inhibited_in_flight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.bailout_preserves_phase_and_sheds_ext_verb' depends on axioms: [propext]\n'LeanCore.NasaTriz.lm_v92_inhibited_after_v37_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LeanCore.NasaTriz.initBatchState_wf' depends on axioms: [propext]\n'LeanCore.NasaTriz.batch_step_preserves_wf' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.batch_trace_preserves_wf' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.retroactive_quarantine_complete' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.fc75_and_pulltest_quarantine_example' depends on axioms: [propext]\n'LeanCore.NasaTriz.icd_step_preserves_wf' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.icd_trace_preserves_wf' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.icd_debt_ceiling_preserved' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.n_minus_2_release_history_retained' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.nhb8040_icd_rollup_and_n_minus_2_example' depends on axioms: [propext, Quot.sound]\n'LeanCore.NasaTriz.syntactic_guard_blind_to_intent' depends on axioms: [propext]\n'LeanCore.NasaTriz.framing_error_outside_tcb' depends on axioms: [propext]"
+  },
+  "tla_extensions": {
+    "scope": "exploratory",
+    "passed": true,
+    "returncode": 0,
+    "wall_time_s": 0.8579,
+    "results_file": "results/tla_extensions_results.json",
+    "load_error": null,
+    "model_checks": {
+      "CanaryQuarantine": {
+        "passed_expectation": true,
+        "no_error": true,
+        "deadlock_found": false,
+        "violated_invariant": null,
+        "states_generated": 210,
+        "distinct_states": 161,
+        "state_space_depth": 14,
+        "counterexample_summary": null,
+        "wall_time_s": 0.7274,
+        "modeling_assumption": "Assumes calibrated positive/negative canaries detect drift (PositiveCanaryPasses == ~driftInjected /\\ NegativeCanaryDetectsSeed == ~driftInjected)"
+      }
+    },
+    "raw_results": {
+      "tool": "TLA+ / TLC",
+      "tla2tools_version": "1.7.4",
+      "tla2tools_sha256": "936A262061C914694DFD669A543BE24573C45D5AA0FF20A8B96B23D01E050E88",
+      "models": {
+        "CanaryQuarantine": {
+          "tlc_version": "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+          "no_error": true,
+          "deadlock_found": false,
+          "violated_invariant": null,
+          "states_generated": 210,
+          "distinct_states": 161,
+          "states_left_on_queue": 0,
+          "state_space_depth": 14,
+          "tlc_reported_duration": "00s",
+          "counterexample_state_count": 0,
+          "counterexample_transition_count": 0,
+          "counterexample_summary": null,
+          "counterexample_trace": [],
+          "spec": "CanaryQuarantine",
+          "config": "CanaryQuarantine.cfg",
+          "deadlock_check_enabled": true,
+          "exit_code": 0,
+          "wall_time_s": 0.7274,
+          "wall_time_ms": 727.4
+        }
+      }
+    },
+    "output": "CanaryQuarantine: no_error=True, deadlock_found=False, states_generated=210, distinct_states=161, depth=14, wall_time_s=0.7274\nWrote results\\tla_extensions_results.json"
+  },
+  "python_hypothesis_tests": {
+    "passed": true,
+    "returncode": 0,
+    "wall_time_s": 1.1663,
+    "test_file": "python/tests/test_nasa_triz_proofs.py",
+    "passed_count": 18,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "error_count": 0,
+    "pytest_reported_duration_s": 0.85,
+    "summary_line": "18 passed in 0.85s",
+    "output": "..................                                                       [100%]\n18 passed in 0.85s"
+  }
+}

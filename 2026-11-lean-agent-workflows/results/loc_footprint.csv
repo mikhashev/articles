@@ -1,0 +1,12 @@
+component,language,scope,loc
+Lean 4 specifications,Lean 4,main_study,560
+Lean 4 proofs,Lean 4,main_study,1206
+Lean 4 JSON-RPC glue,Lean 4,main_study,379
+Python models & SQLite controller,Python,main_study,1532
+Python Lean IPC client & wrappers,Python,main_study,806
+Hypothesis stateful & property suite,Python,main_study,689
+TLA+ concurrency specifications,TLA+,main_study,139
+Exploratory Lean 4 NASA-TRIZ specifications,Lean 4,exploratory,331
+Exploratory Lean 4 NASA-TRIZ proofs,Lean 4,exploratory,631
+Exploratory TLA+ CanaryQuarantine specification,TLA+,exploratory,137
+Exploratory Python NASA-TRIZ suite & verifier,Python,exploratory,1411

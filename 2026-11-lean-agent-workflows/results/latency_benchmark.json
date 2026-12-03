@@ -1,0 +1,52 @@
+{
+  "summaries": {
+    "python_sqlite_memory": {
+      "n": 1000,
+      "min_ms": 0.0242,
+      "p50_ms": 0.0271,
+      "p95_ms": 0.0301,
+      "p99_ms": 0.0759,
+      "max_ms": 0.2881,
+      "mean_ms": 0.028,
+      "std_ms": 0.0117
+    },
+    "lean_persistent_ipc": {
+      "n": 1000,
+      "min_ms": 0.0182,
+      "p50_ms": 0.0202,
+      "p95_ms": 0.0405,
+      "p99_ms": 0.0926,
+      "max_ms": 0.2986,
+      "mean_ms": 0.0234,
+      "std_ms": 0.0155
+    },
+    "arm2a_locked_wal_plus_lean": {
+      "n": 1000,
+      "min_ms": 0.0862,
+      "p50_ms": 0.1207,
+      "p95_ms": 0.2376,
+      "p99_ms": 1.4781,
+      "max_ms": 4.3051,
+      "mean_ms": 0.1712,
+      "std_ms": 0.331
+    },
+    "lean_oneshot_subprocess": {
+      "n": 20,
+      "min_ms": 29.0301,
+      "p50_ms": 31.5921,
+      "p95_ms": 34.4807,
+      "p99_ms": 36.9128,
+      "max_ms": 36.9128,
+      "mean_ms": 31.7816,
+      "std_ms": 1.7982
+    }
+  },
+  "mann_whitney_u": {
+    "python_sqlite_vs_lean_ipc_u": 926198.0,
+    "python_sqlite_vs_lean_ipc_p": 2.863542381146843e-239,
+    "python_sqlite_vs_lean_ipc_rank_biserial_r": 0.8523959999999999,
+    "lean_ipc_vs_oneshot_u": 0.0,
+    "lean_ipc_vs_oneshot_p": 1.2848282541451834e-14,
+    "lean_ipc_vs_oneshot_rank_biserial_r": -1.0
+  }
+}
