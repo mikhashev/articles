@@ -1,0 +1,30 @@
+--- board start, 64x64: 40 starts
+periodic share: mean 36.9%, sd 12.7, min 14.9%, median 33.8%, max 68.1% (CC's estimate for a random start 40.0%)
+variance of the count: mean 59.92 (min 41.74, max 113.31); periodic part 24.06 (min 6.22, max 77.22); the rest 35.87 (min 34.71, max 36.91)
+regression: R^2 min 0.9963 mean 0.9992; column coefficient 0.2505 (min 0.2449, max 0.2594); row coefficient 0.2505 (min 0.2428, max 0.2592); independent cells predict 0.2000
+variance of the start's column sums 15.95, row sums 15.76 (binomial 16.00); variance over time of the window's column sum 176.4, row sum 198.1 (independent cells: 256); the boards' seed: share 30.1%, lines 1 and 2 3.9% / 22.1%
+--- hash start, 64x64: 40 starts
+periodic share: mean 33.3%, sd 14.3, min 13.5%, median 28.9%, max 72.3% (CC's estimate for a random start 40.0%)
+variance of the count: mean 57.63 (min 41.77, max 131.49); periodic part 21.58 (min 5.81, max 95.06); the rest 36.06 (min 34.81, max 37.70)
+regression: R^2 min 0.9963 mean 0.9990; column coefficient 0.2502 (min 0.2414, max 0.2570); row coefficient 0.2500 (min 0.2444, max 0.2558); independent cells predict 0.2000
+variance of the start's column sums 15.38, row sums 15.98 (binomial 16.00); variance over time of the window's column sum 176.3, row sum 219.6 (independent cells: 256); the boards' seed: share 18.7%, lines 1 and 2 3.6% / 3.1%
+--- board start, 128x128: 16 starts
+periodic share: mean 19.9%, sd 6.1, min 13.3%, median 17.8%, max 38.4% (CC's estimate for a random start 22.2%)
+variance of the count: mean 61.78 (min 56.69, max 79.64); periodic part 12.61 (min 7.67, max 30.58); the rest 49.17 (min 47.57, max 50.90)
+regression: R^2 min 0.9922 mean 0.9957; column coefficient 0.1252 (min 0.1195, max 0.1291); row coefficient 0.1252 (min 0.1231, max 0.1310); independent cells predict 0.1111
+variance of the start's column sums 30.95, row sums 31.50 (binomial 32.00); variance over time of the window's column sum 442.3, row sum 477.3 (independent cells: 512); the boards' seed: share 17.5%, lines 1 and 2 2.3% / 7.0%
+--- hash start, 128x128: 16 starts
+periodic share: mean 23.8%, sd 5.1, min 15.2%, median 24.9%, max 32.6% (CC's estimate for a random start 22.2%)
+variance of the count: mean 64.47 (min 58.28, max 70.84); periodic part 15.55 (min 8.88, max 22.62); the rest 48.91 (min 46.84, max 50.52)
+regression: R^2 min 0.9932 mean 0.9967; column coefficient 0.1250 (min 0.1191, max 0.1297); row coefficient 0.1246 (min 0.1219, max 0.1291); independent cells predict 0.1111
+variance of the start's column sums 33.09, row sums 31.76 (binomial 32.00); variance over time of the window's column sum 482.3, row sum 480.7 (independent cells: 512); the boards' seed: share 15.2%, lines 1 and 2 1.5% / 8.6%
+--- board start, 256x256: 6 starts
+periodic share: mean 11.5%, sd 3.0, min 8.0%, median 11.1%, max 15.6% (CC's estimate for a random start 11.8%)
+variance of the count: mean 63.69 (min 60.66, max 69.08); periodic part 7.41 (min 4.85, max 10.80); the rest 56.28 (min 54.73, max 58.28)
+regression: R^2 min 0.9711 mean 0.9824; column coefficient 0.0614 (min 0.0601, max 0.0623); row coefficient 0.0617 (min 0.0608, max 0.0626); independent cells predict 0.0588
+variance of the start's column sums 59.89, row sums 60.66 (binomial 64.00); variance over time of the window's column sum 893.5, row sum 1148.8 (independent cells: 1024); the boards' seed: share 8.4%, lines 1 and 2 0.3% / 2.2%
+--- hash start, 256x256: 6 starts
+periodic share: mean 12.2%, sd 3.5, min 6.9%, median 12.2%, max 16.5% (CC's estimate for a random start 11.8%)
+variance of the count: mean 63.68 (min 60.47, max 67.14); periodic part 7.84 (min 4.14, max 10.94); the rest 55.84 (min 54.75, max 56.69)
+regression: R^2 min 0.9681 mean 0.9818; column coefficient 0.0619 (min 0.0607, max 0.0629); row coefficient 0.0628 (min 0.0610, max 0.0641); independent cells predict 0.0588
+variance of the start's column sums 60.95, row sums 60.39 (binomial 64.00); variance over time of the window's column sum 1016.1, row sum 912.3 (independent cells: 1024); the boards' seed: share 12.2%, lines 1 and 2 0.6% / 1.8%

@@ -1,0 +1,463 @@
+{
+  "frozen": true,
+  "planSha256": "d288c653d75e31c144baede4b3eb7b379f9c69e9483ffd216a6326e01304fccc",
+  "amendmentSha256": "b2df3127e631de06a19ff4bdc542d065cb59b269c001630977fdcca4d8a640ef",
+  "plan": [
+    {
+      "size": 96,
+      "window": 8,
+      "density": 0.5
+    },
+    {
+      "size": 96,
+      "window": 8,
+      "density": 0.25
+    },
+    {
+      "size": 96,
+      "window": 16,
+      "density": 0.5
+    },
+    {
+      "size": 96,
+      "window": 32,
+      "density": 0.5
+    },
+    {
+      "size": 96,
+      "window": 32,
+      "density": 0.25
+    },
+    {
+      "size": 160,
+      "window": 8,
+      "density": 0.5
+    },
+    {
+      "size": 160,
+      "window": 8,
+      "density": 0.25
+    },
+    {
+      "size": 160,
+      "window": 16,
+      "density": 0.5
+    },
+    {
+      "size": 160,
+      "window": 32,
+      "density": 0.5
+    },
+    {
+      "size": 160,
+      "window": 32,
+      "density": 0.25
+    }
+  ],
+  "starts": 40,
+  "periods": 512,
+  "windowAt": "edge",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261210
+  },
+  "summaries": [
+    {
+      "size": 96,
+      "window": 8,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 0.998803857468237,
+        "minSlope": 0.9669266047297296,
+        "maxSlope": 1.0807722528009394,
+        "startsAboveTwo": 0,
+        "medianRatio": 0.9048194928726043,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.15384615384615385,
+        "measured": 0.15983505389354166,
+        "deviation": 0.03892785030802075,
+        "interval": [
+          0.14415363813096868,
+          0.1775452572167763
+        ],
+        "halfWidth": 0.10852276202887477,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 13.444419513118282,
+        "measured": 13.399588408072798,
+        "deviation": -0.003334551186962005,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.004019513451538214,
+        "pearson": 0.9947884267236103,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 96,
+      "window": 8,
+      "density": 0.25,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0119153849658225,
+        "minSlope": 0.9301517268579333,
+        "maxSlope": 1.0604583084725536,
+        "startsAboveTwo": 4,
+        "medianRatio": 1.1695856427056475,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.15384615384615385,
+        "measured": 0.1623737294175288,
+        "deviation": 0.05542924121393722,
+        "interval": [
+          0.14504380177537993,
+          0.1802863352417641
+        ],
+        "halfWidth": 0.11453823376574856,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 10.060464100226127,
+        "measured": 10.000270469983414,
+        "deviation": -0.005983186227100607,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.00641288957720951,
+        "pearson": 0.9925600747145438,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 96,
+      "window": 16,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 0.9988655581087826,
+        "minSlope": 0.9523357886973242,
+        "maxSlope": 1.018511311590767,
+        "startsAboveTwo": 0,
+        "medianRatio": 0.8563746175928872,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.2857142857142857,
+        "measured": 0.3057752082405968,
+        "deviation": 0.0702132288420888,
+        "interval": [
+          0.2718622514152503,
+          0.3409159850847859
+        ],
+        "halfWidth": 0.1208440339216873,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 44.444362026837304,
+        "measured": 44.26854025125488,
+        "deviation": -0.003955997286590641,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.005284114204664431,
+        "pearson": 0.998015349804178,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 96,
+      "window": 32,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 0.9989157364145497,
+        "minSlope": 0.9648623348879452,
+        "maxSlope": 1.0261234456889818,
+        "startsAboveTwo": 2,
+        "medianRatio": 0.926903411406127,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.5,
+        "measured": 0.5226161686012598,
+        "deviation": 0.045232337202519624,
+        "interval": [
+          0.4696247305910204,
+          0.5716532449347116
+        ],
+        "halfWidth": 0.1020285143436912,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 113.77756678870351,
+        "measured": 112.96206019719573,
+        "deviation": -0.007167551693404225,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.00998399479442262,
+        "pearson": 0.9962577308196549,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 96,
+      "window": 32,
+      "density": 0.25,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0007225422178543,
+        "minSlope": 0.9662926962209323,
+        "maxSlope": 1.029243398421102,
+        "startsAboveTwo": 4,
+        "medianRatio": 1.1601909432384219,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.5,
+        "measured": 0.5349677064674377,
+        "deviation": 0.06993541293487548,
+        "interval": [
+          0.480319098900248,
+          0.5823625929055974
+        ],
+        "halfWidth": 0.10204349400534946,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 85.13979536059138,
+        "measured": 84.80677733023973,
+        "deviation": -0.003911426248339289,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.007260834748156482,
+        "pearson": 0.9986724185420301,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 160,
+      "window": 8,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0042973985385288,
+        "minSlope": 0.9538921808914309,
+        "maxSlope": 1.0527667519311634,
+        "startsAboveTwo": 0,
+        "medianRatio": 1.0123176742673456,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.09523809523809523,
+        "measured": 0.09417129224478699,
+        "deviation": -0.011201431429736591,
+        "interval": [
+          0.08721807559362657,
+          0.10097140799695575
+        ],
+        "halfWidth": 0.07220499511747822,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 14.43999598435974,
+        "measured": 14.424810585975667,
+        "deviation": -0.0010516206791553605,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.003995213310217687,
+        "pearson": 0.9853999640308213,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 160,
+      "window": 8,
+      "density": 0.25,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0063342087913028,
+        "minSlope": 0.9301684547769501,
+        "maxSlope": 1.0489299777104635,
+        "startsAboveTwo": 0,
+        "medianRatio": 1.040645033138203,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.09523809523809523,
+        "measured": 0.097952341777219,
+        "deviation": 0.02849958866079951,
+        "interval": [
+          0.09067855863364056,
+          0.10546437748907757
+        ],
+        "halfWidth": 0.07762554899104428,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 10.817495205400233,
+        "measured": 10.785356764793395,
+        "deviation": -0.0029709687868217385,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.003972574568861111,
+        "pearson": 0.9862788980643156,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 160,
+      "window": 16,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0008541711157766,
+        "minSlope": 0.9732995755264929,
+        "maxSlope": 1.0330419081134732,
+        "startsAboveTwo": 0,
+        "medianRatio": 0.8990208343103141,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.18181818181818182,
+        "measured": 0.17705729936452588,
+        "deviation": -0.02618485349510767,
+        "interval": [
+          0.16043974041309117,
+          0.1939532357964743
+        ],
+        "halfWidth": 0.09216211230430361,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 51.83998558374024,
+        "measured": 51.7215491664414,
+        "deviation": -0.00228465374681713,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.004475758497985867,
+        "pearson": 0.9959110393015889,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 160,
+      "window": 32,
+      "density": 0.5,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0007333960125153,
+        "minSlope": 0.9734170163881782,
+        "maxSlope": 1.0322803215883292,
+        "startsAboveTwo": 2,
+        "medianRatio": 0.9025298149224967,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.33333333333333337,
+        "measured": 0.3290269991714034,
+        "deviation": -0.012919002485789975,
+        "interval": [
+          0.291707297722896,
+          0.3651074629898208
+        ],
+        "halfWidth": 0.11010024790038715,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 163.83995443750004,
+        "measured": 163.93093872189348,
+        "deviation": 0.0005553241558557103,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.007299916861871987,
+        "pearson": 0.9967091548816537,
+        "outcome": "holds"
+      }
+    },
+    {
+      "size": 160,
+      "window": 32,
+      "density": 0.25,
+      "starts": 40,
+      "h1": {
+        "medianSlope": 1.0004673734466476,
+        "minSlope": 0.9785652334667573,
+        "maxSlope": 1.0323066005622437,
+        "startsAboveTwo": 2,
+        "medianRatio": 1.0278900853474346,
+        "outcome": "holds"
+      },
+      "share": {
+        "predicted": 0.33333333333333337,
+        "measured": 0.3750427312186253,
+        "deviation": 0.12512819365587577,
+        "interval": [
+          0.3353201270341402,
+          0.41316341336314133
+        ],
+        "halfWidth": 0.11676492949350166,
+        "outcome": "holds"
+      },
+      "nonPeriodic": {
+        "predicted": 122.73811734437497,
+        "measured": 122.04406436920003,
+        "deviation": -0.005654746790905938,
+        "outcome": "holds"
+      },
+      "h3": {
+        "meanAbsoluteError": 0.005427988566951931,
+        "pearson": 0.9984975810584746,
+        "outcome": "holds"
+      }
+    }
+  ],
+  "verdict": {
+    "m1": "supported",
+    "m3": "supported",
+    "m2": "supported",
+    "densityPairs": [
+      {
+        "size": 96,
+        "window": 8,
+        "deviation": 0.015634767601224356,
+        "outcome": "holds"
+      },
+      {
+        "size": 96,
+        "window": 32,
+        "deviation": 0.023088380320634812,
+        "outcome": "holds"
+      },
+      {
+        "size": 160,
+        "window": 8,
+        "deviation": 0.038600910032672416,
+        "outcome": "holds"
+      },
+      {
+        "size": 160,
+        "window": 32,
+        "deviation": 0.12269463774888567,
+        "outcome": "holds"
+      }
+    ],
+    "counts": {
+      "shareRefuted": 0,
+      "shareUndecided": 0,
+      "npRefuted": 0,
+      "rhoRefuted": 0
+    }
+  }
+}

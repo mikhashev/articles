@@ -1,0 +1,25 @@
+starts.jsonl: 400 rows; keys of a row: ['density', 'densityMeasured', 'intercept', 'nonPeriodicVariance', 'periodicVariance', 'predictedPeriodicVariance', 'predictedShare', 'residual', 'seed', 'share', 'size', 'slope', 'splitHalfNoise', 'totalVariance', 'window']
+article table: 10 rows
+  N=96 W=8 rho=0.5: all 8 cells equal
+  N=96 W=8 rho=0.25: all 8 cells equal
+  N=96 W=16 rho=0.5: all 8 cells equal
+  N=96 W=32 rho=0.5: all 8 cells equal
+  N=96 W=32 rho=0.25: all 8 cells equal
+  N=160 W=8 rho=0.5: all 8 cells equal
+  N=160 W=8 rho=0.25: all 8 cells equal
+  N=160 W=16 rho=0.5: all 8 cells equal
+  N=160 W=32 rho=0.5: all 8 cells equal
+  N=160 W=32 rho=0.25: all 8 cells equal
+table as a whole: equal
+slope medians: 0.9988..1.0119 (article: 0.999-1.012)
+share deviations: -2.6%..+12.5% (article: -2.6% to +12.5%)
+V_np deviations: -0.72%..+0.06% (article: -0.72% to +0.06%); below the formula in 9 of 10, magnitudes 0.06..0.72% (article: 9 of 10, by 0.1-0.7%)
+H3 MAE: 0.40..1.00 pp (article: 0.40-1.00); r: 0.9854..0.9987
+bootstrap half-width as % of the prediction: 7.2..12.1% (article: 7.2-12.1%)
+95% interval misses the prediction at N=160 W=32 rho=0.25: interval from 0.3353, prediction 0.3333 (article: 0.375, from 0.335, 0.333)
+interval contains the prediction in 9 of 10 (article: 9 of 10)
+density pairs: N=96 W=8: 1.6% holds, N=96 W=32: 2.3% holds, N=160 W=8: 3.9% holds, N=160 W=32: 12.3% holds (article: 1.6, 2.3, 3.9, 12.3%)
+verdict: supported, supported, supported; counts {'shareRefuted': 0, 'shareUndecided': 0, 'npRefuted': 0, 'rhoRefuted': 0}
+configurations with any start above 2: 5 of 10, values [2, 2, 2, 4, 4] (article: 5 of 10, those with 2 or 4)
+medians of residual / noise at rho = 0.25: {(96, 8): 1.17, (96, 32): 1.16, (160, 8): 1.041, (160, 32): 1.028} (article: 1.17 and 1.16 on N = 96, 1.04 and 1.03 on N = 160, windows 8 and 32)
+share deviations on N = 96: [3.8927850308020746, 5.542924121393722, 7.02132288420888, 4.523233720251962, 6.9935412934875485] (article: all above, +3.9% to +7.0%)

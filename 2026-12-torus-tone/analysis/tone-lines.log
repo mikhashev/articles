@@ -1,0 +1,12 @@
+468736 samples (7324 periods of 64); count mean 129.093, variance 51.446
+periodic part: 30.0% of the count's variance
+k   Hz        amplitude (particles)  share of variance
+1   732.4     2.028                  4.00%
+2   1464.8    4.747                  21.90%
+3   2197.3    0.328                  0.10%
+4   2929.7    0.022                  0.00%
+5   3662.1    0.973                  0.92%
+6   4394.5    0.934                  0.85%
+7   5127.0    0.447                  0.19%
+8   5859.4    0.009                  0.00%
+loudest line: k = 2, 1464.8 Hz
