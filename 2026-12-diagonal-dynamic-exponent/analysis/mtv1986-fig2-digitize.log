@@ -1,0 +1,6 @@
+slope 16-192 -0.570; octaves -0.513 / -0.588 / -0.534 / -0.687
+t  16: 1986 curve 8.473e-03, this study 8.523e-03, ratio 1.006
+t  32: 1986 curve 6.030e-03, this study 5.975e-03, ratio 0.991
+t  64: 1986 curve 3.921e-03, this study 4.035e-03, ratio 1.029
+t 128: 1986 curve 2.758e-03, this study 2.657e-03, ratio 0.963
+t 192: 1986 curve 2.015e-03, this study 2.067e-03, ratio 1.026

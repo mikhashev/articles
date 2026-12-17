@@ -1,0 +1,504 @@
+{
+  "planSha256": "dc0ea1407d815311332da392be528cdc9f625388153f61cc6ee98b5c65449463",
+  "resamples": 10000,
+  "report": {
+    "control-a|0.25|rr|m1|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 2976,
+          "k": 0.034710022954362235,
+          "tau": 1027.1049613917894,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1028,
+          "withinOneSample": false,
+          "crossImMax": 0.04463442742962595,
+          "crossReMax": 0.01377480193373967,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 11202,
+          "k": 0.017355011477181118,
+          "tau": 3972.412581458105,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 3974,
+          "withinOneSample": false,
+          "crossImMax": 0.022099713574070732,
+          "crossReMax": 0.02289053011651033,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 47670,
+          "k": 0.008677505738590559,
+          "tau": 16191.661996559087,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 724.0773439350246,
+          "tauV2": 16192,
+          "withinOneSample": false,
+          "crossImMax": 0.02199627214025083,
+          "crossReMax": 0.01681742885210545,
+          "starts": 1000
+        }
+      ],
+      "z": 1.9892977767559838,
+      "zSecondEstimator": 1.9886845127502164,
+      "sd": 0.02315807310485478,
+      "interval95": [
+        1.9439274091079137,
+        2.034852200999434
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 1027.1049613917894,
+      "branches": "monotone"
+    },
+    "control-a|0.25|rr|m2|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 2976,
+          "k": 0.06942004590872447,
+          "tau": 252.91198413691208,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 90.50966799187808,
+          "tauV2": 254,
+          "withinOneSample": false,
+          "crossImMax": 0.08717801403198881,
+          "crossReMax": 0.005986400754007979,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 11202,
+          "k": 0.034710022954362235,
+          "tau": 1017.0291039532808,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1018,
+          "withinOneSample": false,
+          "crossImMax": 0.04401167378946179,
+          "crossReMax": 0.018452081767126483,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 47670,
+          "k": 0.017355011477181118,
+          "tau": 4004.6398933521796,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 4006,
+          "withinOneSample": false,
+          "crossImMax": 0.028474324700408688,
+          "crossReMax": 0.015074290247560414,
+          "starts": 1000
+        }
+      ],
+      "z": 1.992482606324806,
+      "zSecondEstimator": 1.98963100952027,
+      "sd": 0.01036352630430847,
+      "interval95": [
+        1.9721821409491034,
+        2.0124779431423194
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 252.91198413691208,
+      "branches": "monotone"
+    },
+    "control-a|0.25|jj|m1|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 2976,
+          "k": 0.034710022954362235,
+          "tau": 1.436744118077001,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.04463442742962595,
+          "crossReMax": 0.01377480193373967,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 11202,
+          "k": 0.017355011477181118,
+          "tau": 1.4421193897471623,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.022099713574070732,
+          "crossReMax": 0.02289053011651033,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 47670,
+          "k": 0.008677505738590559,
+          "tau": 1.4423324911034254,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 724.0773439350246,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.02199627214025083,
+          "crossReMax": 0.01681742885210545,
+          "starts": 1000
+        }
+      ],
+      "z": 0.0028003173487501933,
+      "zSecondEstimator": 0,
+      "sd": 0.0007044763493188048,
+      "interval95": [
+        0.0014104734062754475,
+        0.0041984841809849524
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 1.436744118077001,
+      "branches": "monotone"
+    },
+    "control-a|0.25|jj|m2|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 2976,
+          "k": 0.06942004590872447,
+          "tau": 1.4121735278268965,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 90.50966799187808,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.08717801403198881,
+          "crossReMax": 0.005986400754007979,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 11202,
+          "k": 0.034710022954362235,
+          "tau": 1.4365486848033677,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.04401167378946179,
+          "crossReMax": 0.018452081767126483,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 47670,
+          "k": 0.017355011477181118,
+          "tau": 1.441077724917879,
+          "lobe": false,
+          "spacing": null,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 2,
+          "withinOneSample": true,
+          "crossImMax": 0.028474324700408688,
+          "crossReMax": 0.015074290247560414,
+          "starts": 1000
+        }
+      ],
+      "z": 0.014615385974115913,
+      "zSecondEstimator": 0,
+      "sd": 0.0006959425353176841,
+      "interval95": [
+        0.013249643915251661,
+        0.015960695707775138
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 1.4121735278268965,
+      "branches": "monotone"
+    },
+    "hpp_gas|0.25|rr|m1|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 4364,
+          "k": 0.034710022954362235,
+          "tau": 1435.0932033482336,
+          "lobe": true,
+          "spacing": 179.05882352941177,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1436,
+          "withinOneSample": false,
+          "crossImMax": 0.967895343944959,
+          "crossReMax": 0.016596003712519968,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 13922,
+          "k": 0.017355011477181118,
+          "tau": 4501.137922919845,
+          "lobe": true,
+          "spacing": 359.2307692307692,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 4494,
+          "withinOneSample": false,
+          "crossImMax": 0.9792689067283092,
+          "crossReMax": 0.02178966750529123,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 55684,
+          "k": 0.008677505738590559,
+          "tau": 14114.199530364633,
+          "lobe": true,
+          "spacing": 720.3,
+          "nominalPeriod": 724.0773439350246,
+          "tauV2": 14058,
+          "withinOneSample": false,
+          "crossImMax": 0.98653063411968,
+          "crossReMax": 0.025342224515899996,
+          "starts": 1000
+        }
+      ],
+      "z": 1.6489654841516308,
+      "zSecondEstimator": 1.64563185288062,
+      "sd": 0.014454962130430342,
+      "interval95": [
+        1.6235011690760022,
+        1.6795756821281669
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 1435.0932033482336,
+      "branches": "lobe"
+    },
+    "hpp_gas|0.25|rr|m2|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 4364,
+          "k": 0.06942004590872447,
+          "tau": 438.888554254382,
+          "lobe": true,
+          "spacing": 89.2,
+          "nominalPeriod": 90.50966799187808,
+          "tauV2": 408,
+          "withinOneSample": false,
+          "crossImMax": 0.9492692200672294,
+          "crossReMax": 0.013970121983762102,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 13922,
+          "k": 0.034710022954362235,
+          "tau": 1445.6008720548496,
+          "lobe": true,
+          "spacing": 179.05882352941177,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1438,
+          "withinOneSample": false,
+          "crossImMax": 0.9679970377076788,
+          "crossReMax": 0.03317435238373079,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 55684,
+          "k": 0.017355011477181118,
+          "tau": 4600.409083894156,
+          "lobe": true,
+          "spacing": 359.2307692307692,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 4504,
+          "withinOneSample": false,
+          "crossImMax": 0.9795768312536816,
+          "crossReMax": 0.02346316162963426,
+          "starts": 1000
+        }
+      ],
+      "z": 1.694917802165741,
+      "zSecondEstimator": 1.7322828850543674,
+      "sd": 0.00812719139724193,
+      "interval95": [
+        1.6793200850898242,
+        1.710827231387665
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 438.888554254382,
+      "branches": "lobe"
+    },
+    "hpp_gas|0.25|jj|m1|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 4364,
+          "k": 0.034710022954362235,
+          "tau": 1462.702717762847,
+          "lobe": true,
+          "spacing": 178.8235294117647,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1438,
+          "withinOneSample": false,
+          "crossImMax": 0.967895343944959,
+          "crossReMax": 0.016596003712519968,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 13922,
+          "k": 0.017355011477181118,
+          "tau": 4588.120076837742,
+          "lobe": true,
+          "spacing": 359.0769230769231,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 4502,
+          "withinOneSample": false,
+          "crossImMax": 0.9792689067283092,
+          "crossReMax": 0.02178966750529123,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 55684,
+          "k": 0.008677505738590559,
+          "tau": 14277.61376735338,
+          "lobe": true,
+          "spacing": 720.2,
+          "nominalPeriod": 724.0773439350246,
+          "tauV2": 14066,
+          "withinOneSample": false,
+          "crossImMax": 0.98653063411968,
+          "crossReMax": 0.025342224515899996,
+          "starts": 1000
+        }
+      ],
+      "z": 1.6435231959153354,
+      "zSecondEstimator": 1.6450382707643043,
+      "sd": 0.014328675727038453,
+      "interval95": [
+        1.6150206036478725,
+        1.671281963151308
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 1462.702717762847,
+      "branches": "lobe"
+    },
+    "hpp_gas|0.25|jj|m2|f01": {
+      "points": [
+        {
+          "size": 256,
+          "window": 4364,
+          "k": 0.06942004590872447,
+          "tau": 450.14916503063176,
+          "lobe": true,
+          "spacing": 89.0909090909091,
+          "nominalPeriod": 90.50966799187808,
+          "tauV2": 448,
+          "withinOneSample": false,
+          "crossImMax": 0.9492692200672294,
+          "crossReMax": 0.013970121983762102,
+          "starts": 1000
+        },
+        {
+          "size": 512,
+          "window": 13922,
+          "k": 0.034710022954362235,
+          "tau": 1476.3868769184182,
+          "lobe": true,
+          "spacing": 179.05882352941177,
+          "nominalPeriod": 181.01933598375615,
+          "tauV2": 1440,
+          "withinOneSample": false,
+          "crossImMax": 0.9679970377076788,
+          "crossReMax": 0.03317435238373079,
+          "starts": 1000
+        },
+        {
+          "size": 1024,
+          "window": 55684,
+          "k": 0.017355011477181118,
+          "tau": 4671.396353334628,
+          "lobe": true,
+          "spacing": 359.1111111111111,
+          "nominalPeriod": 362.0386719675123,
+          "tauV2": 4672,
+          "withinOneSample": false,
+          "crossImMax": 0.9795768312536816,
+          "crossReMax": 0.02346316162963426,
+          "starts": 1000
+        }
+      ],
+      "z": 1.6876894048627369,
+      "zSecondEstimator": 1.6912348184112067,
+      "sd": 0.007693266947875007,
+      "interval95": [
+        1.6722236243856838,
+        1.7023268901048332
+      ],
+      "resamplesWithZ": 10000,
+      "pointsUsed": 3,
+      "censored": 0,
+      "minTau": 450.14916503063176,
+      "branches": "lobe"
+    }
+  },
+  "decisions": {
+    "0.25": {
+      "controlA": {
+        "z": 1.9892977767559838,
+        "sd": 0.02315807310485478,
+        "valid": true,
+        "r1": false,
+        "complete": false
+      },
+      "rr": {
+        "z": 1.6489654841516308,
+        "sd": 0.014454962130430342,
+        "delta": -0.34033229260435305,
+        "deltaInterval95": [
+          -0.3924183833665158,
+          -0.2851423350983131
+        ],
+        "verdict": "inconclusive: incomplete data"
+      },
+      "jj": {
+        "z": 1.6435231959153354,
+        "sd": 0.014328675727038453,
+        "delta": -0.3457745808406485,
+        "deltaInterval95": [
+          -0.39945756064899207,
+          -0.292331351556514
+        ],
+        "verdict": "inconclusive: incomplete data"
+      }
+    }
+  },
+  "h1": "inconclusive",
+  "channelsDisagree": false,
+  "anomalousAtHalfDensity": []
+}
